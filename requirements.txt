@@ -14,7 +14,7 @@ pdfminer-six==20260107
 pycparser==3.0 ; implementation_name != 'PyPy' and platform_python_implementation != 'PyPy'
 pydantic==2.13.4
 pydantic-core==2.46.4
-python-multipart==0.0.30
+python-multipart==0.0.31
 starlette==1.2.1
 typing-extensions==4.15.0
 typing-inspection==0.4.2
